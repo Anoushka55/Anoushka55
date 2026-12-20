@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 161 46" width="161" height="46" role="img" aria-label="LINKEDIN"><defs>
+<filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+  <feGaussianBlur stdDeviation="2.2" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="glowS" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="1.6" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+  <path d="M30 0H0V30" fill="none" stroke="#5cc4f5" stroke-opacity=".06"/>
+</pattern>
+</defs><style>@keyframes dash{to{stroke-dashoffset:-60}}.dsh{animation:dash 2.2s linear infinite}@keyframes bl{0%,55%{opacity:1}56%,100%{opacity:0}}.bl{animation:bl 1s steps(1,end) infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><path d="M8 1H160V38L153 45H1V8Z" fill="#5cc4f5" fill-opacity=".07" stroke="#5cc4f5" stroke-opacity=".6" stroke-width="1.4"/><path class="dsh" d="M8 1H160V38L153 45H1V8Z" fill="none" stroke="#c6e1f2" stroke-width="2" stroke-dasharray="14 46" filter="url(#glowS)"/><text x="18" y="29" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Mono','DejaVu Sans Mono','Courier New',monospace" font-size="14" font-weight="700" fill="#5cc4f5">&gt;</text><text x="36" y="29" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Mono','DejaVu Sans Mono','Courier New',monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#c6e1f2">LINKEDIN</text><rect class="bl" x="124" y="16" width="8" height="16" fill="#5cc4f5"/></svg>
