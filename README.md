@@ -11,7 +11,7 @@
 <img src="assets/h-skills.svg" alt="Skill matrix" width="100%">
 
 <div align="center">
-  <img src="assets/skills.svg" alt="Holographic skill carousel of tech stack icons" width="100%">
+  <img src="assets/skills.svg" alt="Holographic skill carousel: Gen AI, Agents, Knowledge, Back-end, Front-end, Cloud and data" width="100%">
 </div>
 
 <img src="assets/h-contact.svg" alt="Contact" width="100%">
