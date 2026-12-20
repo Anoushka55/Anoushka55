@@ -4,12 +4,9 @@
 
 <img src="assets/h-about.svg" alt="About me" width="100%">
 
-I'm **Anoushka**, an AI engineer. I build agentic AI systems, RAG pipelines and knowledge graphs, and I like taking an idea from proof of concept all the way to a working product.
-
-- 🤖 Agentic AI: multi-agent orchestration, tool use and governance
-- 🕸️ Knowledge graphs: ontology design and graph reasoning
-- 🔎 RAG and LLM apps: retrieval, evaluation and deployment
-- 🎓 B.Tech in Information Technology with Honors in AI, KJ Somaiya College of Engineering
+<div align="center">
+  <img src="assets/about.svg" alt="Anoushka, an AI engineer. Focus: agentic AI, RAG and knowledge graphs. Mission: idea to proof of concept to product. B.Tech in Information Technology with Honors in AI, KJ Somaiya College of Engineering." width="100%">
+</div>
 
 <img src="assets/h-skills.svg" alt="Skill matrix" width="100%">
 
