@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Anoushka Sharma - AI Engineer" width="100%">
+  <img src="assets/banner.svg" alt="Anoushka - AI Engineer" width="100%">
 </div>
 
 <img src="assets/h-about.svg" alt="About me" width="100%">
 
-I'm **Anoushka Sharma**, an AI engineer. I build agentic AI systems, RAG pipelines and knowledge graphs, and I like taking an idea from proof of concept all the way to a working product.
+I'm **Anoushka**, an AI engineer. I build agentic AI systems, RAG pipelines and knowledge graphs, and I like taking an idea from proof of concept all the way to a working product.
 
 - 🤖 Agentic AI: multi-agent orchestration, tool use and governance
 - 🕸️ Knowledge graphs: ontology design and graph reasoning
@@ -14,7 +14,7 @@ I'm **Anoushka Sharma**, an AI engineer. I build agentic AI systems, RAG pipelin
 <img src="assets/h-skills.svg" alt="Skill matrix" width="100%">
 
 <div align="center">
-  <img src="assets/skills.svg" alt="Holographic skill carousel: Gen AI, Agents, Knowledge, Back-end, Front-end, Cloud and data" width="100%">
+  <img src="assets/skills.svg" alt="Holographic skill carousel of tech stack icons" width="100%">
 </div>
 
 <img src="assets/h-contact.svg" alt="Contact" width="100%">
